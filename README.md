@@ -1,6 +1,6 @@
 <div align="center">
 
-# Talabathula L S N Neeraj Kumar
+# TALABATHULA L S N NEERAJ KUMAR
 
 ### Aspiring Data Analyst
 
