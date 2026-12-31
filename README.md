@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./Neeraj_Portrait.svg"
+       width="350"
+       alt="Neeraj Kumar"/>
+</p>
+
 <div align="center">
 
 # TALABATHULA L S N NEERAJ KUMAR
