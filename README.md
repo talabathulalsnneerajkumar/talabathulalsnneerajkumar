@@ -10,7 +10,7 @@
 
 ### Aspiring Data Analyst
 
-**SQL · Python · Power BI · Excel**
+**🗄️ SQL · 🐍 Python · 📊 Power BI · 📗 Excel**
 
 I turn messy, real-world data into clear dashboards and reports that help teams decide faster.
 
